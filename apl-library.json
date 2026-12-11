@@ -1,0 +1,20 @@
+{
+  "name": "django_organizations",
+  "package": "django-organizations",
+  "version": "1.0.0",
+  "title": "مكتبة django_organizations للغة APL",
+  "description": "مكتبة organizations للغة APL. كلمات عربية للغة APL تلف حزمة organizations.",
+  "entry": "django_organizations_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-organizations"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_organizations"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_organizations"
+}
